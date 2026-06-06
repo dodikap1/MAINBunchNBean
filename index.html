@@ -758,6 +758,37 @@ footer {
   line-height: 1;
   user-select: none;
 }
+
+@media (max-width: 600px) {
+  .sticky-promo .full-text { display: none; }
+  .sticky-promo .short-text { display: inline; }
+  #sticky-bar { padding: 12px 16px; justify-content: center; }
+}
+@media (min-width: 601px) {
+  .sticky-promo .short-text { display: none; }
+  .sticky-promo .full-text { display: inline; }
+}
+
+@media (max-width: 600px) {
+  .fd-img-item img {
+    object-fit: contain !important;
+    background: var(--chalk) !important;
+  }
+  .fd-imgs {
+    height: auto !important;
+    gap: 8px;
+  }
+  .fd-img-item {
+    height: 45vw !important;
+  }
+  .fd-inner {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem;
+  }
+  .fd-title {
+    font-size: clamp(2rem, 10vw, 3rem) !important;
+  }
+}
 </style>
 </head>
 <body>
@@ -767,7 +798,7 @@ footer {
 <div id="watermark">🌸</div>
 <div id="sticky-bar">
   <div class="sticky-promo-wrap">
-    <a href="#fathers-day" class="sticky-promo">Father's Day bouquets — pre-order now</a>
+    <a href="#fathers-day" class="sticky-promo"><span class="full-text">Father's Day bouquets — pre-order now</span><span class="short-text">Father's Day — pre-order now</span></a>
     <div class="sticky-dropdown">
       <div class="dropdown-title">Father's Day<br><span>Bouquets</span></div>
       <p class="dropdown-pun">"Because a dad can appreciate a pretty flower — that's what he married, isn't it?"</p>
